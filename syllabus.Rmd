@@ -194,9 +194,9 @@ Grades will be assigned using the following scheme (also available under the "Gr
 |Quiz 1                          |10\%                      |
 |Quiz 2                          |10\%                      |
 |Programming Assignment 1        |15\%                      |
-|Programming Assignment 2        |15\%                      |
+|Programming Assignment 2        |10\%                      |
 |Final Project - Proposal        |10\%                      |
-|Final Project - R script        |20\%                      |
+|Final Project - R script        |25\%                      |
 |Final Project - Presentation    |10\%                      |
 |Final Project - Written Report  |5\%                       |
 
@@ -234,7 +234,7 @@ You will be allowed two attempts for each quiz and your grade on each quiz will 
 |Quiz 1            | Immediately | 11:00p CT on `r due_dates[["quiz1"]]`  |
 |Quiz 2            | Immediately | 11:00p CT on `r due_dates[["quiz2"]]`  |
 
-## B. Programming Assignments (30\%)
+## B. Programming Assignments (25\%)
 
 After we've covered preliminary topics in the first two weeks of the course, I'll ask you to complete two programming assignments.
 In these assignments, you'll create R scripts to accomplish common tasks in data exploration and statistical analysis.
@@ -254,7 +254,7 @@ Your completed assignment must be uploaded to the appropriate folder in the "Dro
 
 <br>
 
-## C. Final Project (45\%)
+## C. Final Project (50\%)
 
 Unlike the quizzes and programming assignments, the final project will be relatively unstructured.
 In this project, you will be asked to augment what you've learned about base R with other functionality available in external packages.
