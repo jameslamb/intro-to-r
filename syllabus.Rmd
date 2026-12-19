@@ -14,7 +14,7 @@ urlcolor: blue
 ---
 
 ```{r calculateDates, echo = FALSE}
-fp_pres_dt <- as.Date("2026-08-08")
+fp_pres_dt <- as.Date("2027-02-20")
 
 # full month name, day, 4-digit year
 fmt <- "%B %d, %Y"
