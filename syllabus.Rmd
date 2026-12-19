@@ -205,19 +205,19 @@ And letter grades will be assigned using the following scale:
 
 > **A**  - 94\% or higher
 >
-> **A-** - 87\% $\leq$ grade < 94\%
+> **A-** - 90\% $\leq$ grade < 94\%
 >
-> **B+**  - 85\% $\leq$ grade < 87\%
+> **B+**  - 88\% $\leq$ grade < 90\%
 >
-> **B**  - 82\% $\leq$ grade < 85\%
+> **B**  - 85\% $\leq$ grade < 88\%
 >
-> **B-** - 75\% $\leq$ grade < 82\%
+> **B-** - 78\% $\leq$ grade < 85\%
 >
-> **C+**  - 73\% $\leq$ grade < 75\%
+> **C+**  - 76\% $\leq$ grade < 78\%
 >
-> **C**  - 70\% $\leq$ grade < 73\%
+> **C**  - 73\% $\leq$ grade < 76\%
 >
-> **F**  - Less than 70\%
+> **F**  - Less than 73\%
 
 ## A. Quizzes (25\%)
 
@@ -344,8 +344,6 @@ For more, see https://www.marquette.edu/provost/integrity-pledge.php.
 
 ## E. AI Policy
 
-The university's policies on artificial intelligence ("AI"), including large language models ("LLMs"), can be found at https://www.marquette.edu/center-for-teaching-and-learning/emerging-technologies-artificial-intelligence.php.
-
 In this course, you are permitted to use LLMs (sometimes called "generative AI" or "agentic AI") if you think they will aid your learning.
 
 If you use those technologies, I encourage you to only use them for limited debugging help, similar to the way you'd use a search engine or conversation with a trusted colleague.
@@ -353,6 +351,14 @@ The assignments are designed to gradually increase in difficulty and to teach yo
 
 Regardless of the technologies you use, you are responsible for everything you submit and will receive a grade consistent with the rubrics for those assignments.
 _"this AI tool told me this is how R works"_ will not be considered an acceptable excuse for submissions that fail to meet the requirements.
+
+As the College of Business Administration's policy, found at https://www.marquette.edu/business/student-ai/, says:
+
+> _You must direct the tool, critically review everything it produces, and make every final decision yourself._
+> ...
+> _Work that is generated, decided, or completed by AI without your own independent judgment is not your work and does not satisfy this policy._
+
+More details can be found at https://www.marquette.edu/center-for-teaching-and-learning/emerging-technologies-artificial-intelligence.php.
 
 Your understanding of your final project code will be tested during the **Final Project Presentation**, and failure to demonstrate understanding there will result in lost points.
 
