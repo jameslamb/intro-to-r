@@ -105,8 +105,12 @@ maxes <- apply(
 #
 #    Your solution must use the "ineq" package.
 #
+#    Your solution must use '::'.
+#
 #    Your solution must not use `install.packages()`, `install_remote()`, or similar
 #    (even if you have to run such code separately one time to install relevant packages).
+#
+#    Your solution must call 'library()'.
 #
 #    Your solution must not modify `entropies` after it has been created.
 #
