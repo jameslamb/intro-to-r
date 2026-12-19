@@ -198,6 +198,7 @@ In the file, implement 2 functions:
         - `<n>` is replaced with the number of columns in the data
     - returns a `data.frame` representation of the file's contents
     - does not directly call `download.file()`, or otherwise leave files on the filesystem
+    - calls `return()`
 * `get_dataset()`
     - takes 2 arguments:
         - `url`: same interpretation as above
@@ -205,6 +206,7 @@ In the file, implement 2 functions:
     - calls `get_remote_data()` and uses its result
     - returns a `data.frame` with the first `num_rows` of the data indicated by `url`
     - does not directly call `download.file()`, or otherwise leave files on the filesystem
+    - calls `return()`
 
 Your submitted script should only contain `library()` calls (if you choose to use external packages) and your implementations
 of those 2 functions.
